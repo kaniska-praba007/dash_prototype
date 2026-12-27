@@ -29,12 +29,13 @@ cargo run --release
 | **Reset Arena**     | `R`                                                                        |
 
 ## Project Structure
-
+```text
 src/
 ├── main.rs      # Window setup, input polling, fixed-timestep accumulator loop
 ├── config.rs    # All tuned movement, physics, and game-feel constants
 ├── physics.rs   # World state, timers, movement, collision, reset orbs, particles
 └── render.rs    # Pure rendering, inline 8x8 pixel sprite, dash trails, minimal HUD
+```
 
 Keeping config.rs, physics.rs, and render.rs separated makes it easy to tweak movement values without touching logic, and keeps physics completely decoupled from drawing code.
 
